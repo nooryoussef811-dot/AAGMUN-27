@@ -45621,7 +45621,18 @@ a.u-link.u-text-hover-color-var.hover {
 }
 
 
+@media (max-width: 575px) {
+  .u-header .u-sheet-1 {
+    min-height: 81px;
+  }
 
+  .u-header .u-menu-1 {
+    width: auto;
+    margin-top: 35px;
+    margin-right: 0;
+    margin-bottom: 14px;
+  }
+}
  .u-footer {
   background-image: none;
 }
@@ -45661,9 +45672,7 @@ a.u-link.u-text-hover-color-var.hover {
 
   .u-footer .u-text-1 {
     width: auto;
-    margin-top: 0;
-    margin-left: 0;
-    margin-right: 0;
+    margin: 13px 0 12px;
   }
 }
 

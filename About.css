@@ -15,7 +15,7 @@
 .u-section-1 .u-image-1 {
   width: 641px;
   height: 641px;
-  background-image: url("images/Screenshot2026-12-30213154.png");
+  background-image: url("images/Screenshot2027-01-01180830.png");
   background-position: 50% 50%;
   background-size: cover;
   --animation-custom_in-translate_x: -200px;
@@ -78,7 +78,7 @@
 
 @media (max-width: 767px) {
   .u-section-1 .u-sheet-1 {
-    min-height: 988px;
+    min-height: 929px;
   }
 
   .u-section-1 .u-shape-1 {
@@ -94,7 +94,7 @@
   }
 
   .u-section-1 .u-group-1 {
-    min-height: 277px;
+    min-height: 215px;
     width: 511px;
     margin-top: 19px;
     margin-bottom: 60px;
@@ -429,6 +429,24 @@
   padding: 20px;
 }
 
+.u-section-3 .u-container-layout-3 {
+  padding: 8px 0;
+}
+
+.u-section-3 .u-image-1 {
+  width: 440px;
+  height: 342px;
+  transform-origin: center center;
+  transform: scaleX(-1);
+  margin: 40px auto 0 93px;
+}
+
+.u-section-3 .u-image-2 {
+  width: 453px;
+  height: 342px;
+  margin: -342px 114px 0 auto;
+}
+
 .u-section-3 .u-carousel-control-1 {
   background-image: none;
   width: 55px;
@@ -478,6 +496,10 @@
   .u-section-3 .u-gallery-inner-2 {
     grid-gap: 10px;
     grid-template-columns: repeat(3, auto);
+  }
+
+  .u-section-3 .u-image-2 {
+    margin-top: -397px;
   }
 }
 
@@ -541,6 +563,10 @@
   .u-section-3 .u-gallery-inner-2 {
     grid-template-columns: repeat(1, auto);
   }
+
+  .u-section-3 .u-image-2 {
+    margin-right: 87px;
+  }
 }
 
 @media (max-width: 575px) {
@@ -556,6 +582,18 @@
     width: auto;
     margin-right: initial;
     margin-left: initial;
+  }
+
+  .u-section-3 .u-image-1 {
+    width: 340px;
+    height: 264px;
+    margin-left: 0;
+  }
+
+  .u-section-3 .u-image-2 {
+    width: 340px;
+    height: 257px;
+    margin-right: 0;
   }
 }.u-section-4 .u-sheet-1 {
   min-height: 532px;
@@ -1020,4 +1058,14 @@
   }
 } .u-section-7 {
   min-height: 501px;
+}
+
+.u-section-7 .u-map-1 {
+  height: 501px;
+}
+
+@media (max-width: 1199px) {
+  .u-section-7 .u-map-1 {
+    height: auto;
+  }
 }

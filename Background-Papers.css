@@ -42,7 +42,7 @@
 .u-section-1 .u-image-1 {
   width: 521px;
   height: 408px;
-  margin: 0 auto 0 0;
+  margin: 0 auto 0 9px;
 }
 
 @media (max-width: 1199px) {
@@ -61,6 +61,7 @@
   .u-section-1 .u-image-1 {
     width: 470px;
     height: 368px;
+    margin-left: 0;
   }
 }
 
@@ -117,12 +118,16 @@
   }
 
   .u-section-1 .u-layout-cell-2 {
-    min-height: 247px;
+    min-height: 266px;
   }
 
   .u-section-1 .u-image-1 {
-    width: 340px;
-    height: 266px;
+    height: 402px;
+    width: 296px;
+    object-position: 0% 38.91%;
+    margin-top: -68px;
+    margin-bottom: -68px;
+    margin-left: auto;
   }
 }.u-section-2 .u-sheet-1 {
   min-height: 288px;
@@ -713,7 +718,7 @@
   font-weight: 700;
   font-size: 1.125rem;
   --radius: 50px;
-  margin: 392px 321px 60px auto;
+  margin: 392px auto 60px 338px;
   padding: 13px 29px 13px 28px;
 }
 
@@ -732,7 +737,7 @@
   }
 
   .u-section-4 .u-btn-3 {
-    margin-right: 121px;
+    margin-left: 138px;
   }
 }
 
@@ -758,8 +763,9 @@
 
   .u-section-4 .u-btn-3 {
     margin-top: 420px;
-    margin-right: auto;
     margin-left: 139px;
+    padding-right: 20px;
+    padding-left: 19px;
   }
 }
 
@@ -788,33 +794,38 @@
 
 @media (max-width: 575px) {
   .u-section-4 .u-sheet-1 {
-    min-height: 1095px;
+    min-height: 740px;
   }
 
   .u-section-4 .u-text-1 {
     font-size: 2.8125rem;
     width: auto;
-    margin-top: 69px;
-    margin-right: 29px;
-    margin-left: -29px;
-  }
-
-  .u-section-4 .u-text-2 {
-    margin-top: 116px;
+    margin-top: 87px;
+    margin-left: 0;
     margin-right: 0;
   }
 
+  .u-section-4 .u-text-2 {
+    font-size: 1.5rem;
+    margin-top: 103px;
+    margin-right: -61px;
+  }
+
   .u-section-4 .u-btn-1 {
-    margin-top: -192px;
+    font-size: 1rem;
+    margin-top: -117px;
+    margin-left: auto;
   }
 
   .u-section-4 .u-btn-2 {
-    margin-top: -350px;
-    margin-left: -14px;
+    margin-top: -202px;
+    margin-left: auto;
   }
 
   .u-section-4 .u-btn-3 {
-    margin-top: 448px;
-    margin-left: -50px;
+    font-size: 0.875rem;
+    margin-top: 242px;
+    margin-left: auto;
+    margin-bottom: 48px;
   }
 }
